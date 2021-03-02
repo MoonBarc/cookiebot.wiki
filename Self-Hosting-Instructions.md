@@ -23,14 +23,19 @@ To configure the bot, edit the `./config.json` file to your likings. Make sure t
 
 All of Cookie-Bot's chat commands are prefixed by the 🍪 emoji. You can write `:cookie:` in Discord.
 
-To reload the bot, run the `🍪 reload` command. (the space between the cookie and reload is optional!) This will completely reload the configuration, phrases, and emoji files.
-
-
-***
-
+To reload the bot, run the `🍪 reload` command. (the space between the cookie and reload is optional!) This will completely reload the configuration, phrases, emoji, and blacklist files.
 
 ## TROUBLESHOOTING!
 ### `MODULE NOT FOUND SOMETHING BLAH BLAH BLAH`
 You didn't install the dependencies.
+
+### Pterodactyl doesn't detect that it started.
+In the `.env` file, add a new line:
+```sh
+PTERODACTYL_SUPPORT=true
+```
+**NOTE:** if you want to disable it, it is *better to delete the line than set it to false!*
+
+***
 
 For anything else, feel free to contact me on Discord (MoonBarc#0001, id: `285810061672972290`) or open an issue!
